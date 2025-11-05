@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+[![Anindith's GitHub stats](https://github-readme-stats.vercel.app/api?username=anindith123)](https://github.com/anuraghazr/github-readme-stats)
 <!--
 **anindith123/anindith123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
